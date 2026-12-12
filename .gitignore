@@ -12,3 +12,19 @@ local.properties
 *.hprof
 *.jks
 *.keystore
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/android/.gradle/
+flutter_app/android/local.properties
+flutter_app/android/app/build/
+
+# Node.js
+backend/node_modules/
+backend/.env
